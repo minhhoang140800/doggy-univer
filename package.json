@@ -1,0 +1,17 @@
+{
+  "name": "doggy-univer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prebuilt Univer sheets bundle (IIFE) for the doggy trader tool. Library code only, no data.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@univerjs/presets": "1.6.3",
+    "@univerjs/preset-sheets-core": "1.6.3",
+    "@univerjs/preset-sheets-data-validation": "1.6.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
